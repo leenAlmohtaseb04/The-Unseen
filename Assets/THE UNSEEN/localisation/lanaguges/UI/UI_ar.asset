@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_ar
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: ar
+  m_SharedData: {fileID: 11400000, guid: 2d961d9bba5fbea48ab40e2f8cca8a72, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6580146176
+    m_Localized: "\u0625\u0644\u063A\u0627\u0621 \u0627\u0644\u0643\u062A\u0645"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030945296384
+    m_Localized: "\u0627\u0644\u0642\u0627\u0626\u0645\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5314115342336
+    m_Localized: "\u0625\u063A\u0644\u0627\u0642"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5392167145472
+    m_Localized: "\u0645\u063A\u0627\u062F\u0631\u0629 \u0627\u0644\u0645\u0639\u0631\u0636"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5470218948608
+    m_Localized: "\u0627\u0644\u0639\u0648\u062F\u0629 \u0625\u0644\u0649 \u0627\u0644\u0628\u062F\u0627\u064A\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5530918916096
+    m_Localized: "\u0627\u0644\u0645\u0648\u0633\u064A\u0642\u0649"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5583469350912
+    m_Localized: "\u0627\u0644\u0623\u063A\u0646\u064A\u0629 \u0627\u0644\u062A\u0627\u0644\u064A\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5787283165184
+    m_Localized: "\u0627\u0644\u0623\u063A\u0646\u064A\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5827175190528
+    m_Localized: "\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u0635\u0648\u062A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5941700661248
+    m_Localized: "\u0643\u062A\u0645 \u0627\u0644\u0635\u0648\u062A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6002438377472
+    m_Localized: "\u0627\u0644\u0644\u063A\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6138774228992
+    m_Localized: "\u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6222127632384
+    m_Localized: "\u0627\u0644\u0639\u0631\u0628\u064A\u0629"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

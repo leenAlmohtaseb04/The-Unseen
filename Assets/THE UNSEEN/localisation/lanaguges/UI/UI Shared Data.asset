@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 2d961d9bba5fbea48ab40e2f8cca8a72
+  m_Entries:
+  - m_Id: 6580146176
+    m_Key: UI_UNMUTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5030945296384
+    m_Key: UI_MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5314115342336
+    m_Key: UI_CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5392167145472
+    m_Key: UI_EXITy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5470218948608
+    m_Key: UI_RETURN_TO_START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5530918916096
+    m_Key: UI_MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5583469350912
+    m_Key: UI_NEXT_SONG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5787283165184
+    m_Key: UI_PREVIOUS_SONG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5827175190528
+    m_Key: UI_VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5941700661248
+    m_Key: UI_MUTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6002438377472
+    m_Key: UI_LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6138774228992
+    m_Key: UI_ENGLISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6222127632384
+    m_Key: UI_ARABIC
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7443520118473883675
+  references:
+    version: 2
+    RefIds:
+    - rid: 7443520118473883675
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1788598955203

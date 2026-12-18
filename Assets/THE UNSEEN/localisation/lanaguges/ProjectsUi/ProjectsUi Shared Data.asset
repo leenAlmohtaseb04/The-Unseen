@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: ProjectsUi Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: ProjectsUi
+  m_TableCollectionNameGuidString: 7e0f770d002938c4692c66fcf4563cbc
+  m_Entries:
+  - m_Id: 40277184512
+    m_Key: MOTION_WITHIN_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 224147083264
+    m_Key: MOTION_WITHIN_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419098333184
+    m_Key: MOTION_WITHIN_ALT_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 498358095872
+    m_Key: MOTION_WITHIN_ALT_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 559326498816
+    m_Key: PATIENT_CARE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 699890208768
+    m_Key: PATIENT_CARE_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 770488733696
+    m_Key: ESCAPE_ROOM_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 850822238208
+    m_Key: ESCAPE_ROOM_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 915682955264
+    m_Key: MUSCLE_MR_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1047551873024
+    m_Key: MUSCLE_MR_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1245632073728
+    m_Key: TEXTBOOKS_VR_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1331195875328
+    m_Key: TEXTBOOKS_VR_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1417032306688
+    m_Key: MEMENTO_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1529104109568
+    m_Key: MEMENTO_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1610410692608
+    m_Key: SNAKE_GAME_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3465882701824
+    m_Key: SNAKE_GAME_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3549630369792
+    m_Key: CHAR_CONTROLLER_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3641443684352
+    m_Key: CHAR_CONTROLLER_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3708351221760
+    m_Key: HUSKY_RIG_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3858142400512
+    m_Key: HUSKY_RIG_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4010311749632
+    m_Key: CITY_ENV_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4105543421952
+    m_Key: CITY_ENV_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4195372830720
+    m_Key: WAVES_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4260971745280
+    m_Key: WAVES_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4332912447488
+    m_Key: SKILLS_3D_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4396066082816
+    m_Key: SKILLS_3D_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419519834427392
+    m_Key: VELORIA_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419663103463424
+    m_Key: VELORIA_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419759270465536
+    m_Key: JAWAKER_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420072475922432
+    m_Key: JAWAKER_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420143883948032
+    m_Key: MLRS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420277065682944
+    m_Key: MLRS_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420368103051264
+    m_Key: PRESTIGE_CAMPAIGN_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420480179048448
+    m_Key: PRESTIGE_CAMPAIGN_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420563326930944
+    m_Key: DOT_JORDAN_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420640539873280
+    m_Key: DOT_JORDAN_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420737512181760
+    m_Key: GOD_OF_WAR_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420841971322880
+    m_Key: GOD_OF_WAR_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421144972038144
+    m_Key: PRESTIGE_PROMOS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421262953615360
+    m_Key: PRESTIGE_PROMOS_DESC
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7443520121811763274
+  references:
+    version: 2
+    RefIds:
+    - rid: 7443520121811763274
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1788612822863

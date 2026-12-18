@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ProjectsUi_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 7e0f770d002938c4692c66fcf4563cbc, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 40277184512
+    m_Localized: Motion From Within
+    m_Metadata:
+      m_Items: []
+  - m_Id: 224147083264
+    m_Localized: "Explore human biology from the inside \nan immersive VR experience
+      that turns complex science into an unforgettable journey."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419098333184
+    m_Localized: "Motion From Within \u2014 Alternate Version"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 498358095872
+    m_Localized: A refined take on the same experience, where visual storytelling
+      makes learning feel effortless.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 559326498816
+    m_Localized: Virtual Patient Care
+    m_Metadata:
+      m_Items: []
+  - m_Id: 699890208768
+    m_Localized: 'A clinically accurate VR simulation that prepares healthcare learners
+      for real decisions in a risk-free environment.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 770488733696
+    m_Localized: VR Escape Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 850822238208
+    m_Localized: A gripping VR puzzle experience where every clue counts and every
+      second matters.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 915682955264
+    m_Localized: Muscle Deep Dive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1047551873024
+    m_Localized: An anatomically precise mixed reality tool that brings the human
+      muscular system to life before your eyes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1245632073728
+    m_Localized: Bringing Textbooks to Life
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1331195875328
+    m_Localized: A groundbreaking VR system that transforms passive reading into
+      an immersive, hands-on learning journey.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1417032306688
+    m_Localized: MEMENTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1529104109568
+    m_Localized: "Meet an AI companion designed to listen \u2014 a safe, immersive
+      space for reflection and personal growth."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1610410692608
+    m_Localized: Snake Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3465882701824
+    m_Localized: A beloved arcade classic, rebuilt from the ground up with clean,
+      responsive gameplay.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3549630369792
+    m_Localized: 2D Character Controller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3641443684352
+    m_Localized: A polished movement and animation system that proves great gameplay
+      starts with the smallest details.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3708351221760
+    m_Localized: Husky Character Rig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3858142400512
+    m_Localized: A production-ready character rig showcasing the technical craft
+      behind every animated movement.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4010311749632
+    m_Localized: Procedural City Environment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4105543421952
+    m_Localized: A striking urban environment where architecture, light, and atmosphere
+      come together in perfect harmony.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4195372830720
+    m_Localized: Waves in Motion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4260971745280
+    m_Localized: A physically accurate ocean simulation where every wave feels powerful,
+      real, and alive.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4332912447488
+    m_Localized: 3D Skill Studies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4396066082816
+    m_Localized: A refined collection of 3D studies showcasing versatility across
+      modeling, lighting, and rendering.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419519834427392
+    m_Localized: Veloria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419663103463424
+    m_Localized: A luxury brand identity crafted to speak elegance in every color,
+      curve, and letter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419759270465536
+    m_Localized: Jawaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420072475922432
+    m_Localized: Vibrant game assets designed to make every card and icon feel alive
+      and engaging.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420143883948032
+    m_Localized: 'MLRS '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420277065682944
+    m_Localized: A bold visual campaign that captures an entire mission's identity
+      in a single striking poster.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420368103051264
+    m_Localized: Prestige Tourism
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420480179048448
+    m_Localized: A refined visual campaign designed to make every traveler feel like
+      a VIP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420563326930944
+    m_Localized: Photoshop Design Studies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420640539873280
+    m_Localized: A showcase of advanced retouching skill, turning ordinary photos
+      into standout visuals.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420737512181760
+    m_Localized: "God of War \u2014 Cinematic Trailer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 420841971322880
+    m_Localized: An AI-powered cinematic trailer that reimagines familiar footage
+      as a bold new narrative.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421144972038144
+    m_Localized: Prestige Promo Series
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421262953615360
+    m_Localized: A cinematic promo series that turns luxury travel into an experience
+      worth chasing.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
